@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Letícia Carvalho - Nail Designer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="img/logo.png" alt="">
+</div>
+
+<nav id="menu">
+
+<ul class="menu-list">
+<li><a href="#home">Início</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#contato">Contato</a></li>
+<li><a href="https://www.instagram.com/leticiacarvalhonails_/"><i class="fab fa-instagram"></i></a></li>
+</ul>
+
+<div class="hamburger" id="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+</nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<h1 class="reveal">Beleza e Cuidado para Suas Mãos</h1>
+
+<p class="reveal">
+Manicure, Pedicure e Design de Sobrancelhas com qualidade profissional.
+</p>
+
+<a href="#contato" class="btn reveal">Agendar Horário</a>
+
+</section>
+
+
+
+<section class="servicos" id="servicos">
+
+<h2 class="reveal">Nossos Serviços</h2>
+
+<div class="cards">
+
+<div class="card reveal">
+<i class="fa-solid fa-hand-sparkles"></i>
+<h3>Manicure</h3>
+<p>Unhas bem cuidadas com acabamento profissional.</p>
+</div>
+
+<div class="card reveal">
+<i class="fa-solid fa-spa"></i>
+<h3>Pedicure</h3>
+<p>Cuidado completo para seus pés.</p>
+</div>
+
+<div class="card reveal">
+<i class="fa-solid fa-eye"></i>
+<h3>Sobrancelhas</h3>
+<p>Design perfeito para valorizar seu olhar.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="sobre reveal" id="sobre">
+
+<h2>Sobre Nós</h2>
+
+<p>
+Somos especialistas em beleza e cuidado pessoal. Nosso objetivo é
+realçar sua autoestima através de serviços de manicure, pedicure e
+design de sobrancelhas feitos com carinho e profissionalismo.
+</p>
+
+</section>
+
+
+
+
+
+
+<section class="contato reveal" id="contato">
+
+<h2>Agende Seu Horário</h2>
+
+<p>Entre em contato conosco pelo WhatsApp ou redes sociais.</p>
+
+<a href="https://wa.me/5511973033394" target="_blanck" class="btn">
+Falar no WhatsApp
+</a>
+
+</section>
+
+
+
+<footer>
+
+<p>
+© 2026 Letícia Carvalho - Todos os direitos reservados
+</p>
+
+</footer>
+
+
+
+<a href="https://wa.me/5511973033394" class="whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<script>
+
+const hamburger = document.getElementById('hamburger');
+const menuList = document.querySelector('.menu-list');
+
+hamburger.addEventListener('click', () => {
+
+menuList.classList.toggle('active');
+
+});
+
+
+const reveals = document.querySelectorAll(".reveal");
+
+window.addEventListener("scroll", () => {
+
+for(let i = 0; i < reveals.length; i++){
+
+let windowHeight = window.innerHeight;
+let elementTop = reveals[i].getBoundingClientRect().top;
+let visible = 100;
+
+if(elementTop < windowHeight - visible){
+
+reveals[i].classList.add("active");
+
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
